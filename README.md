@@ -1,0 +1,1 @@
+This project performs semantic segmentation on the DeepGlobe Land Cover dataset by first extracting multi-scale features from a pretrained encoder, then training a decoder to predict pixel-wise land cover classes from these stored features.
